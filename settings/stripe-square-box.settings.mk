@@ -1,0 +1,3 @@
+COLOR1 ?= \#D6D2C6
+COLOR2 ?= \#76A29E
+COLOR3 ?= navy
