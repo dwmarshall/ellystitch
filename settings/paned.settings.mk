@@ -1,2 +1,0 @@
-COLOR1 ?= \#DCACA4
-COLOR2 ?= \#524D4A

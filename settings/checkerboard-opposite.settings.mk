@@ -1,3 +1,0 @@
-COLOR2 ?= \#E45276
-COLOR1 ?= \#b7b09d
-COLOR3 ?= \#524D4A
