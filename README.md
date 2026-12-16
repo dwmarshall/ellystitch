@@ -9,6 +9,14 @@ coordinates. You can start with the included mushroom example without writing
 Python or learning to program. There is no graphical design window; you run a
 short command and then open the resulting picture.
 
+## Support
+
+This software is shared as-is and is not supported. I do not provide technical
+support or help with installation, setup, or running it. If you are unsure how
+to follow these instructions, please ask someone else with the relevant computer
+experience to help you. You are welcome to report bugs or suggest features on
+GitHub, but doing so does not come with a promise of assistance or a fix.
+
 ## What you need
 
 - A Windows PC or a Mac.
