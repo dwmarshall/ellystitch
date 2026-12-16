@@ -1,3 +1,3 @@
-COLOR1 ?= red
+COLOR1 ?= navy
 COLOR2 ?= \#b7b09d
-COLOR3 ?= blue
+COLOR3 ?= \#87cefa
