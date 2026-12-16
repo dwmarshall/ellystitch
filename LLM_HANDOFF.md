@@ -2,6 +2,12 @@
 
 Use this repository to create embroidery thread-layout YAML files, substitute colors into generic templates, and render preview PNGs.
 
+Templates and settings live in the `patterns/` Git submodule. The root
+`templates` and `settings` symlinks preserve existing Makefile paths. After
+cloning, run `git submodule update --init --recursive` (or clone with
+`--recurse-submodules`). Commit template and settings changes inside `patterns/`
+first, then stage `patterns` in this repository to record the updated commit.
+
 ## Core files
 
 - `templates/*.yaml`
