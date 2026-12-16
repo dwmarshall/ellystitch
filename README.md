@@ -321,3 +321,29 @@ if you want to keep the pictures for comparison.
 
 If a path or filename contains spaces, put it in double quotes, for example
 `--output "my mushroom.png"`.
+
+## Report a problem or suggest a feature
+
+If something is not working, or you have an idea for making Ellystitch more
+useful, [create a GitHub issue](https://github.com/dwmarshall/ellystitch/issues).
+An issue is a message where we can discuss a problem or feature request.
+**You need a GitHub account to create one.** If you do not have an account,
+[sign up for GitHub](https://github.com/signup), then sign in.
+
+1. Open the [Issues page](https://github.com/dwmarshall/ellystitch/issues) and
+   check whether someone has already reported the same problem or idea. If so,
+   you can add a comment to that issue.
+2. Click **New issue** and choose the appropriate type if GitHub offers a choice.
+3. Give it a short, descriptive title, such as “Mushroom chart will not open on
+   Windows” or “Add a way to show thread shade numbers.”
+4. Describe your problem or idea, then submit the issue.
+
+For a **problem**, include whether you use Windows or Mac, the command you ran,
+what you expected, and what happened instead. Copy the full error message if
+there is one. A screenshot and the YAML file that caused the problem can help;
+you can attach files to the issue. Remove any personal information before
+posting, since issues in a public repository are visible to everyone.
+
+For a **feature request**, explain what you would like to do and how it would
+help your needlepoint work. You do not need to know how to program or propose
+a technical solution.
